@@ -12,12 +12,10 @@ import java.time.LocalDateTime;
 @Service
 public class TestService {
 
-    private static final Logger log = LoggerFactory.getLogger(TestService.class);
-    private static String testString = null;
+    private String testString = null;
 
     public void loadString(){
         testString = LocalDateTime.now().toString();
-        log.info("'{}' - testString : '{}'", this.hashCode(), testString);
     }
 
     public String getTestString() {

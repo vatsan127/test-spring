@@ -20,7 +20,6 @@ public class TestController {
     @GetMapping("/test")
     public ResponseEntity<String> testController1(){
         var result = testService.getTestString();
-        log.info("'{}' :: TC :: result :'{}'",testService.hashCode(), result);
         return ResponseEntity.ok(result);
     }
 

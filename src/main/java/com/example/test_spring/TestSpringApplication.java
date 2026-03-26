@@ -24,7 +24,6 @@ public class TestSpringApplication {
     @PostConstruct
     public void init(){
         testService.loadString();
-        log.info("Test service init success");
     }
 
 }

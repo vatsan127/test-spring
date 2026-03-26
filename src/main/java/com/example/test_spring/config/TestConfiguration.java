@@ -14,7 +14,6 @@ public class TestConfiguration {
     @Bean(name = "my-name-is-bean")
     public TestService getTestServiceBean(){
         TestService testService = new TestService();
-        log.info("getTestServiceBean :: '{}'", testService.hashCode());
         return testService;
     }
 
