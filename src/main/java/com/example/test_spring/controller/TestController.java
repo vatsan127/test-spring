@@ -10,7 +10,6 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class TestController {
 
-    private static final Logger log = LoggerFactory.getLogger(TestController.class);
     private final TestService testService;
 
     public TestController(TestService testService) {
