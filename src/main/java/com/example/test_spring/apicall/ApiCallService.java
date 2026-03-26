@@ -1,6 +1,5 @@
 package com.example.test_spring.apicall;
 
-import jakarta.annotation.PostConstruct;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.http.MediaType;
